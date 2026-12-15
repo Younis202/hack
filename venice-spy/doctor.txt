@@ -1,0 +1,21 @@
+PASS python >= 3.9
+PASS python 64-bit
+PASS module tkinter
+PASS module cryptography
+PASS module PIL
+PASS tool git
+PASS tool java
+PASS tool javac
+PASS tool keytool
+PASS tool adb
+PASS JDK >= 17 (found 17)
+PASS ANDROID_HOME
+PASS build-tools
+PASS platform android-35 (have: [35])
+PASS licenses accepted
+FAIL apktool.jar
+  auto-downloaded on first build (only needed for the apk route)
+PASS spy module complete (15 files)
+PASS syntax merge.py
+PASS syntax link.py
+PASS syntax VenicePanel.py

@@ -1,0 +1,11 @@
+{
+  "apk": "album.apk",
+  "package": "com.younis.hikayatna",
+  "label": "com.younis.hikayatna",
+  "server": "192.168.1.116",
+  "port": 8443,
+  "key": "sJLz4KdSCPrZ3x1xvqtjnhk28XotbQIEYTumbuS1wR4=",
+  "route": "gradle",
+  "sha256": "815c965d3b42a33226947c28b083f54dd185b58bf31b20e7fb04916230e15fe2",
+  "built": "2026-12-15 03:58:19"
+}

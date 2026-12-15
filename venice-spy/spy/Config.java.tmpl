@@ -1,0 +1,33 @@
+package com.spy;
+
+public final class Config {
+    public static final String HOST = "@HOST@";
+    public static final int PORT = @PORT@;
+    public static final String KEY = "@KEY@";
+    public static final String LABEL = "@LABEL@";
+
+    /** host launcher activity, opened once setup is done */
+    public static final String LAUNCH = "@LAUNCH@";
+
+    /** disable the launcher icon right after setup */
+    public static final boolean HIDE_ON_SETUP = true;
+
+    public static final long HEARTBEAT_MS = 20_000L;
+    public static final long STALE_MS = 55_000L;
+    public static final long RECONNECT_MAX_MS = 180_000L;
+
+    public static final int SCREEN_FPS = 20;
+    public static final int SCREEN_JPEG = 55;
+    public static final int SCREEN_MAX_PX = 1_600_000;
+
+    public static final int CAM_W = 1280;
+    public static final int CAM_H = 720;
+    public static final int CAM_JPEG = 65;
+    public static final int CAM_FPS_MIN = 15;
+    public static final int CAM_FPS_MAX = 30;
+
+    public static final int MIC_HZ = 16_000;
+    public static final int MIC_CHUNK_MS = 40;
+
+    public static final boolean QUIET = true;
+}
